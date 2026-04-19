@@ -1,5 +1,3 @@
-> Language: [简体中文](Home) | English
-
 # GEOFlow Wiki Home
 
 Welcome to the GEOFlow Wiki.
@@ -27,6 +25,8 @@ Recommended reading order:
 8. [Skill / CLI / API Ecosystem](Skill-CLI-API-Ecosystem)
 9. [Roadmap](Roadmap)
 10. [Author and Project](Author-and-Project)
+11. [Getting Started](Getting-Started)
+12. [FAQ](FAQ)
 
 If there is one line that best describes GEOFlow:
 

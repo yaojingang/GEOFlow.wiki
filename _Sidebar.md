@@ -1,6 +1,8 @@
 ## 中文
 
 - [首页](Home)
+- [快速上手](快速上手)
+- [常见问题](常见问题)
 - [什么是 GEOFlow](什么是-GEOFlow)
 - [GEOFlow 方法论](GEOFlow-方法论)
 - [使用边界与内容底线](使用边界与内容底线)
@@ -15,6 +17,8 @@
 ## English
 
 - [Home](Home-English)
+- [Getting Started](Getting-Started)
+- [FAQ](FAQ)
 - [What Is GEOFlow](What-Is-GEOFlow)
 - [GEOFlow Methodology](GEOFlow-Methodology)
 - [Principles and Content Boundaries](Principles-and-Content-Boundaries)

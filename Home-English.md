@@ -27,6 +27,9 @@ Recommended reading order:
 10. [Author and Project](Author-and-Project)
 11. [Getting Started](Getting-Started)
 12. [FAQ](FAQ)
+13. [Deployment Checklist](Deployment-Checklist)
+14. [Theme and Template Workflow](Theme-and-Template-Workflow)
+15. [Model Setup Guide](Model-Setup-Guide)
 
 If there is one line that best describes GEOFlow:
 

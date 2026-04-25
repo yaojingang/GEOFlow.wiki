@@ -16,15 +16,16 @@ For Docker-based deployment, also confirm:
 
 - `docker compose` works normally
 - container networking is healthy
-- `web / postgres / scheduler / worker` are all running
+- `postgres / redis / init / app / queue / scheduler / reverb` are running as needed
 
 ## 2. Environment variables and security items
 
 Before production, check at least:
 
-- `APP_SECRET_KEY` has been replaced with a long random value
+- Laravel `APP_KEY` has been generated and is not empty
 - the default admin password has been changed
-- `SITE_URL` matches the real domain
+- `APP_URL` matches the real domain
+- `ADMIN_BASE_PATH` has been reviewed; do not keep a predictable admin path if the site is public
 - ports, reverse proxy, and HTTPS are configured correctly
 - no real API keys are exposed in the repository or public pages
 
@@ -37,6 +38,8 @@ Confirm:
 - model, task, and material pages can read and write correctly
 - Scheduler can enqueue jobs
 - Worker can execute jobs
+- public storage link works (`php artisan storage:link`)
+- uploaded article images can be accessed under `/storage/uploads/...`
 - logs do not show repeated runtime errors
 
 ## 4. AI model and generation pipeline
@@ -44,10 +47,12 @@ Confirm:
 Before going live, verify at least one full generation chain:
 
 1. model configuration saves successfully
-2. title generation works
-3. body generation works
-4. content lands in draft
-5. review / publish workflow works
+2. at least one enabled chat model has a valid API key
+3. if RAG is required, at least one enabled embedding model is configured and set as default
+4. title generation works
+5. body generation works
+6. content lands in draft
+7. review / publish workflow works
 
 If you use reasoning models or smart failover, also verify:
 
@@ -69,9 +74,19 @@ Also verify:
 - Open Graph
 - structured data
 - article images and list summaries
+- Markdown output, especially headings, lists, tables, and images
 - theme switching does not break the data contract
 
-## 6. Content quality and knowledge assets
+## 6. Admin and update reminders
+
+Confirm:
+
+- admin language switching persists across pages
+- the first-login welcome page does not appear after dismissal unless a new version requires it
+- GitHub version update checks are enabled or intentionally disabled
+- notifications show a visible indicator when `version.json` reports a newer version
+
+## 7. Content quality and knowledge assets
 
 At the business level, verify:
 
@@ -82,7 +97,7 @@ At the business level, verify:
 
 The threshold is not “it generates.” The threshold is “it generates something worth trusting.”
 
-## 7. Monitoring and rollback readiness
+## 8. Monitoring and rollback readiness
 
 Before launch, prepare:
 
@@ -98,7 +113,7 @@ If you use theme packages:
 - keep preview routes available
 - confirm that admin can switch back quickly
 
-## 8. Recommended rollout order
+## 9. Recommended rollout order
 
 The safest order is:
 

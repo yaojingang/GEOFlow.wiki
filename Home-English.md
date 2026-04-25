@@ -38,11 +38,15 @@ If there is one line that best describes GEOFlow:
 Its current strengths include:
 
 - Multi-model integration
+- chat / embedding model types and provider URL adaptation
 - Centralized material libraries
+- author library, knowledge chunks, and vectorization status preview
 - Task scheduling, queueing, and worker execution
 - Draft, review, and publish workflows
 - Search- and AI-citation-ready frontend output
+- GFM Markdown article rendering and legacy image path normalization
 - Theme preview and activation
+- admin i18n, GitHub version update reminders, and admin account management
 - Skill / CLI / API collaboration
 
 The system is meant to amplify the value of real knowledge assets, not to amplify noise.

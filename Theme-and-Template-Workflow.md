@@ -22,10 +22,28 @@ It should not break these system contracts:
 - Open Graph
 - structured data
 - multilingual behavior
+- Markdown rendering rules for article content and list summaries
 
 ## 2. Theme-package structure
 
-The recommended structure is:
+For the current Laravel rewrite, the runtime theme override path is:
+
+```text
+resources/views/theme/<theme-id>/
+├── manifest.json
+├── home.blade.php
+├── category.blade.php
+├── article.blade.php
+├── archive-index.blade.php
+└── archive-month.blade.php
+```
+
+The system resolves views in this order:
+
+1. `theme.<theme-id>.<template>`
+2. built-in `site.<template>` fallback
+
+The `geoflow-template` Skill may still output design artifacts such as:
 
 ```text
 themes/<theme-id>/
@@ -49,6 +67,8 @@ Where:
 - `tokens.json` holds colors, radii, shadows, fonts, and visual tokens
 - `mapping.json` describes module mapping
 - `theme.css` carries the theme styling
+
+Those artifacts are useful for review and iteration, but the production Laravel view override must be copied or converted into `resources/views/theme/<theme-id>/`.
 
 ## 3. Recommended workflow
 

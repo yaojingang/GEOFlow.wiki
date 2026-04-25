@@ -20,11 +20,12 @@ It is closer to:
 Its typical workflow is:
 
 1. Configure models and prompts
-2. Build title, keyword, image, and knowledge libraries
-3. Create tasks and enter scheduling
-4. Execute generation through queues and workers
-5. Move content through draft, review, and publish states
-6. Deliver frontend pages, SEO metadata, and structured data
+2. Build title, keyword, image, author, and knowledge libraries
+3. Optionally configure an embedding model for knowledge-base RAG
+4. Create tasks and enter scheduling
+5. Execute generation through queues and workers
+6. Move content through draft, review, and publish states
+7. Deliver frontend pages, SEO metadata, structured data, and GFM Markdown article content
 
 That is why GEOFlow is not just about “writing faster.” It is about:
 
@@ -32,5 +33,6 @@ That is why GEOFlow is not just about “writing faster.” It is about:
 - turning scattered knowledge into managed assets
 - turning frontend pages into maintainable templates
 - turning AI usage into a managed system capability
+- turning knowledge files into chunked, vectorizable, retrievable content assets
 
 If you want to build an official GEO site, a GEO source site, an internal GEO content backend, or a multi-site content workflow, GEOFlow fits well.

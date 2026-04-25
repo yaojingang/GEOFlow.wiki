@@ -21,7 +21,7 @@ The basic path is:
 1. clone the repository
 2. copy `.env.example` to `.env`
 3. adjust port, site URL, and secret key
-4. start `web + postgres + scheduler + worker`
+4. start `postgres + redis + init + app + queue + scheduler + reverb`
 
 The first goal is not perfect configuration. The first goal is to get a reachable frontend and admin.
 
@@ -34,20 +34,20 @@ Admin path:
 Default credentials:
 
 - username: `admin`
-- password: `admin888`
+- password: `password`
 
 Immediately after login:
 
 - change the admin password
-- change `APP_SECRET_KEY`
+- confirm Laravel `APP_KEY` is generated
 
 ## Step 4: Configure one stable model first
 
 Go to:
 
-`AI Configuration Center -> AI Model Management`
+`AI Configurator -> AI Model Settings`
 
-Start with one stable, reasonably fast chat model.  
+Start with one stable, reasonably fast chat model.
 You do not need the most complex setup for the first validation cycle.
 
 ## Step 5: Prepare the minimum materials
@@ -59,6 +59,7 @@ At minimum, prepare:
 - one body-generation prompt
 - one author
 - one category
+- optionally one image library
 
 If you do not yet have a real knowledge base, do not rush into large-scale task creation.
 
@@ -70,9 +71,27 @@ Recommended minimum task setup:
 - model: one stable chat model
 - prompt: body-generation prompt
 - category: a clear content category
+- generation count and publishing interval: start small
 - review mode: start with draft / review
 
 The first task is for workflow validation, not for scale.
+
+## Step 8: Use RAG only after embedding is ready
+
+Knowledge files can be uploaded and split into chunks first.
+If you want vector retrieval during article generation, configure an `embedding` model and set it as the default embedding model.
+
+If the knowledge preview says vectors were not written, fix embedding setup before assuming RAG is active.
+
+## Step 9: Check frontend output
+
+After publishing one article, check:
+
+- article title, description, and keywords
+- headings, lists, tables, and images in Markdown rendering
+- image URLs under `/storage/uploads/...`
+- category and archive pages
+- Open Graph and structured data
 
 ## Step 7: Verify one full content cycle
 

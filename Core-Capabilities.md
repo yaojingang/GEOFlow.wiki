@@ -8,18 +8,23 @@ GEOFlow already covers a fairly complete operating loop.
 - OpenAI-style API compatibility
 - model fallback and retry behavior
 - smart failover and priority control
+- chat and embedding model types
+- provider URL adaptation for base URLs and full endpoints
 
 ## 2. Material management
 
 - title libraries
 - keyword libraries
 - image libraries
+- author library
 - knowledge bases
+- knowledge chunks and vectorization status preview
 - content prompts and special prompts
 
 ## 3. Task scheduling
 
 - task creation
+- generation count and publishing cadence settings
 - scheduled dispatch
 - queue execution
 - worker processing
@@ -40,9 +45,19 @@ GEOFlow already covers a fairly complete operating loop.
 - SEO metadata
 - Open Graph
 - structured data
+- GFM Markdown rendering for headings, lists, tables, and images
+- uploaded image path normalization
 - theme preview and activation
 
-## 6. Collaboration and extension
+## 6. Admin operations
+
+- multilingual admin UI
+- admin account editing and deletion
+- fixed GEOFlow admin brand
+- GitHub version update reminders
+- first-login welcome letter tied to version rules
+
+## 7. Collaboration and extension
 
 - web admin
 - API

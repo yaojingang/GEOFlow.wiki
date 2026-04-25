@@ -6,7 +6,7 @@ This page explains the safest way to connect AI models to GEOFlow.
 
 Admin path:
 
-`AI Configuration Center -> AI Model Management`
+`AI Configurator -> AI Model Settings`
 
 This area handles:
 
@@ -16,6 +16,7 @@ This area handles:
 - configuring API URL and model ID
 - enabling or disabling models
 - setting failover priority
+- setting the default embedding model
 
 ## 2. What you need to fill in
 
@@ -27,7 +28,7 @@ In most cases you need at least:
 - Bearer Token / API Key
 - model type
 
-The most common starting point is a `chat` model.
+The most common starting point is a `chat` model. If you want knowledge-base RAG, you also need an `embedding` model.
 
 ## 3. API URL rules
 
@@ -36,7 +37,7 @@ GEOFlow supports both:
 - provider base URLs
 - full endpoint URLs
 
-It expands capability-specific paths automatically:
+It expands capability-specific paths automatically when the provider only gives a base URL:
 
 - chat defaults to `/v1/chat/completions`
 - embedding defaults to `/v1/embeddings`
@@ -45,6 +46,15 @@ It also handles versioned base paths such as:
 
 - Zhipu `/api/paas/v4`
 - Volcengine Ark `/api/v3`
+
+Practical examples:
+
+- DeepSeek: `https://api.deepseek.com`
+- OpenAI-compatible proxy: `https://example.com/v1`
+- Zhipu: `https://open.bigmodel.cn/api/paas/v4`
+- Volcengine Ark: `https://ark.cn-beijing.volces.com/api/v3`
+
+Avoid mixing a full chat endpoint with a provider whose actual version path is different unless you have verified it.
 
 ## 4. Model-selection advice
 
@@ -62,22 +72,39 @@ Do not start by optimizing for:
 
 ## 5. Reasoning-model considerations
 
-Some reasoning-capable models stay silent for longer before returning output.  
+Some reasoning-capable models stay silent for longer before returning output.
 That means:
 
 - request timeouts should not be too aggressive
 - low-speed abort settings should not be too strict
 - title and body generation should share sane timeout defaults
 
-A model can be very strong but still be a poor fit for every task.  
+A model can be very strong but still be a poor fit for every task.
 For example, title generation often benefits more from fast models than from the heaviest reasoning models.
 
-## 6. Smart model failover
+## 6. Embedding-model considerations
+
+Embedding models are used for knowledge-base vectorization and RAG retrieval.
+
+Check these points:
+
+- model type is `embedding`
+- API key is valid
+- endpoint supports embeddings
+- dimensions are compatible with current vector storage
+- the model is selected as the default embedding model
+
+If the knowledge preview shows chunks but zero vectors, the knowledge base has been split, but embeddings were not written.
+
+## 7. Smart model failover
 
 GEOFlow currently supports two task modes:
 
 - `fixed`
 - `smart_failover`
+
+Use `fixed` when you want predictable output and cost.
+Use `smart_failover` when uptime matters more than keeping every article on the same provider.
 
 Where:
 

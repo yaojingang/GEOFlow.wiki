@@ -4,9 +4,9 @@
 
 - Admin URL: `/geo_admin/`
 - Default admin username: `admin`
-- Default admin password: `admin888`
+- Default admin password: `password`
 
-After first login, you should change both the admin password and `APP_SECRET_KEY`.
+After first login, change the admin password immediately. For source deployments, make sure Laravel `APP_KEY` has been generated with `php artisan key:generate` or by the Docker `init` service.
 
 ## 2. Is Docker required?
 
@@ -14,7 +14,7 @@ No.
 
 You can:
 
-- use Docker Compose for `web + postgres + scheduler + worker`
+- use Docker Compose for `postgres + redis + init + app + queue + scheduler + reverb`
 - or run PHP and PostgreSQL locally
 
 If the goal is to get started quickly and predictably, Docker is the safer option.
@@ -41,7 +41,7 @@ The public repository only includes source code and configuration templates.
 
 Go to:
 
-`AI Configuration Center -> AI Model Management`
+`AI Configurator -> AI Model Settings`
 
 Then fill in:
 
@@ -49,18 +49,21 @@ Then fill in:
 - Model ID
 - Bearer Token
 
-The system supports OpenAI-style interfaces and already handles several versioned provider URL patterns.
+The system supports OpenAI-style interfaces and handles provider base URLs as well as full endpoint URLs. It also adapts non-`/v1` versioned providers such as Zhipu `/api/paas/v4` and Volcengine Ark `/api/v3`.
+
+For knowledge-base RAG, also configure an `embedding` model and set it as the default embedding model.
 
 ## 6. What is the content-generation pipeline?
 
 The core flow is:
 
-1. Configure models, prompts, and material libraries
-2. Create a task
-3. Let the scheduler enqueue it
-4. Let the worker execute generation
-5. Route content through draft / review / publish
-6. Deliver the result to the frontend
+1. Configure models and prompts
+2. Prepare knowledge, title, keyword, image, and author libraries
+3. Create a task with generation limits and publishing cadence
+4. Let the scheduler enqueue it
+5. Let the worker execute generation
+6. Route content through draft / review / publish
+7. Deliver the result to the frontend
 
 ## 7. Is there a CLI or companion skill support?
 
@@ -78,6 +81,38 @@ It is a good fit for:
 
 - independent GEO websites
 - GEO sub-channels inside official sites
+- internal GEO content operations
+- knowledge-base-driven content production
+- multi-section or multi-site content operations
+
+## 9. Why does a knowledge base show chunks but zero vectors?
+
+This usually means no usable `embedding` model has been configured yet.
+
+GEOFlow can still split the knowledge document into chunks, but vector writing requires:
+
+- an enabled model whose type is `embedding`
+- a valid API key
+- a provider endpoint that supports embeddings
+- the model set as the default embedding model
+
+After configuring it, re-save or re-upload the knowledge base so vectors can be written.
+
+## 10. Why do old article images fail after migration?
+
+Older records may store paths like `/uploads/...`; the Laravel rewrite serves uploaded public files through `/storage/uploads/...`.
+
+Current code normalizes these paths at render time, but the actual files must still exist under `storage/app/public/uploads/...` and `php artisan storage:link` must be valid.
+
+## 11. What is the recommended first workflow?
+
+Use the dashboard quick-start path:
+
+1. configure API
+2. configure materials, including authors
+3. create a task
+
+Start with draft or review mode before enabling full automatic publishing.
 - GEO source sites
 - internal GEO content backends
 - multi-site or multi-channel content operations

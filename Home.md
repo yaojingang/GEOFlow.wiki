@@ -4,6 +4,26 @@
 
 GEOFlow 是一套面向 GEO 内容工程、AI 搜索适配、多站点分发与自动化内容运营的开源系统。它不是简单的 CMS，也不是单纯的 AI 写作工具。它更像一套内容操作系统：把模型、知识库、素材、任务、审核、发布、数据分析、GEOFlow Agent / WordPress REST 分发，以及 Skill / CLI / API 协同能力串成一条完整链路。
 
+## 界面预览
+
+<table>
+  <tr>
+    <td width="33%"><img src="https://raw.githubusercontent.com/yaojingang/GEOFlow/main/docs/images/screenshots/home.png" alt="GEOFlow 中文后台首页" /><br /><sub>后台首页</sub></td>
+    <td width="33%"><img src="https://raw.githubusercontent.com/yaojingang/GEOFlow/main/docs/images/screenshots/analytics.png" alt="GEOFlow 中文数据分析" /><br /><sub>数据分析</sub></td>
+    <td width="33%"><img src="https://raw.githubusercontent.com/yaojingang/GEOFlow/main/docs/images/screenshots/task-management.png" alt="GEOFlow 中文任务管理" /><br /><sub>任务管理</sub></td>
+  </tr>
+  <tr>
+    <td width="33%"><img src="https://raw.githubusercontent.com/yaojingang/GEOFlow/main/docs/images/screenshots/distribution-channel.png" alt="GEOFlow 中文分发渠道详情" /><br /><sub>分发渠道</sub></td>
+    <td width="33%"><img src="https://raw.githubusercontent.com/yaojingang/GEOFlow/main/docs/images/screenshots/materials.png" alt="GEOFlow 中文素材管理" /><br /><sub>素材管理</sub></td>
+    <td width="33%"><img src="https://raw.githubusercontent.com/yaojingang/GEOFlow/main/docs/images/screenshots/ai-config.png" alt="GEOFlow 中文 AI 模型配置" /><br /><sub>AI 模型配置</sub></td>
+  </tr>
+  <tr>
+    <td width="33%"><img src="https://raw.githubusercontent.com/yaojingang/GEOFlow/main/docs/images/screenshots/site-settings.png" alt="GEOFlow 中文网站设置" /><br /><sub>网站设置</sub></td>
+    <td width="33%"></td>
+    <td width="33%"></td>
+  </tr>
+</table>
+
 这个 Wiki 主要回答 6 类问题：
 
 - GEOFlow 到底是什么

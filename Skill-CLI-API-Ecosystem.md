@@ -34,14 +34,20 @@ Best for:
 - orchestrating GEOFlow with larger operating processes
 - avoiding one-off scripts for recurring work
 
-Current public companion skills include:
+Current key companion skills include:
 
-- `geoflow-cli-ops`
-- `geoflow-template`
+- `yao-geoflow-template`
+- `yao-geoflow-design`
+- `yao-geoflow-cli`
 
 They cover:
 
-- CLI-based GEOFlow operations
 - preview-first frontend template mapping and cloning
+- admin Blade, Tailwind, and UI-design iteration
+- local GEOFlow command-line inspections, operations, and content workflows
+
+Companion repository:
+
+- [yaojingang/yao-geo-skills](https://github.com/yaojingang/yao-geo-skills)
 
 The long-term value of Skill / CLI / API support is that GEOFlow can evolve from a backend application into a broader content operating platform.

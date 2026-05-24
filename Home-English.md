@@ -2,7 +2,7 @@
 
 Welcome to the GEOFlow Wiki.
 
-GEOFlow is an open-source system for GEO content engineering, AI-search-ready publishing, and automated content operations. It is not just a CMS and not just an AI writing tool. It is closer to a content operating system that connects models, materials, tasks, review, publishing, frontend delivery, and Skill / CLI / API collaboration into one workflow.
+GEOFlow is an open-source system for GEO content engineering, AI-search-ready publishing, multi-site distribution, and automated content operations. It is not just a CMS and not just an AI writing tool. It is closer to a content operating system that connects models, knowledge bases, materials, tasks, review, publishing, analytics, GEOFlow Agent / WordPress REST distribution, and Skill / CLI / API collaboration into one workflow.
 
 This wiki is meant to answer six questions:
 
@@ -10,7 +10,7 @@ This wiki is meant to answer six questions:
 - Which teams and scenarios it fits
 - What its methodology is
 - What its content boundaries and operating principles are
-- How it should be deployed and adopted
+- How it should be deployed, distributed, and adopted
 - Where it is heading next
 
 Recommended reading order:
@@ -21,33 +21,39 @@ Recommended reading order:
 4. [Use Cases](Use-Cases)
 5. [Deployment Patterns by Scenario](Deployment-Patterns-by-Scenario)
 6. [Core Capabilities](Core-Capabilities)
-7. [Recommended Adoption Path](Recommended-Adoption-Path)
-8. [Skill / CLI / API Ecosystem](Skill-CLI-API-Ecosystem)
-9. [Roadmap](Roadmap)
-10. [Author and Project](Author-and-Project)
-11. [Getting Started](Getting-Started)
-12. [FAQ](FAQ)
-13. [Deployment Guide](Deployment-Guide)
-14. [Deployment Scripts Guide](Deployment-Scripts-Guide)
-15. [Deployment Checklist](Deployment-Checklist)
-16. [Theme and Template Workflow](Theme-and-Template-Workflow)
-17. [Model Setup Guide](Model-Setup-Guide)
+7. [Model Setup Guide](Model-Setup-Guide)
+8. [Knowledge Chunking and RAG](Knowledge-Chunking-and-RAG)
+9. [Distribution Management and Target Sites](Distribution-Management-and-Target-Sites)
+10. [Analytics and Logs](Analytics-and-Logs)
+11. [Recommended Adoption Path](Recommended-Adoption-Path)
+12. [Skill / CLI / API Ecosystem](Skill-CLI-API-Ecosystem)
+13. [Roadmap](Roadmap)
+14. [Author and Project](Author-and-Project)
+15. [Getting Started](Getting-Started)
+16. [FAQ](FAQ)
+17. [Deployment Guide](Deployment-Guide)
+18. [Deployment Scripts Guide](Deployment-Scripts-Guide)
+19. [Deployment Checklist](Deployment-Checklist)
+20. [Theme and Template Workflow](Theme-and-Template-Workflow)
 
 If there is one line that best describes GEOFlow:
 
-> It turns knowledge assets, AI content generation, review, publishing, and frontend presentation into an engineered operating workflow.
+> It turns knowledge assets, AI content generation, review, publishing, analytics, multi-site distribution, and automation into an engineered operating workflow.
 
 Its current strengths include:
 
-- Multi-model integration
-- chat / embedding model types and provider URL adaptation
+- Multi-model integration with OpenAI-compatible providers and native Gemini endpoints
+- chat / embedding model types, provider URL adaptation, and connection tests
 - Centralized material libraries
-- author library, knowledge chunks, and vectorization status preview
+- author libraries, semantic knowledge chunk planning, and vectorization status preview
 - Task scheduling, queueing, and worker execution
-- Draft, review, and publish workflows
+- Draft, review, and publish workflows, including local / channel / local-plus-channel publication scope
 - Search- and AI-citation-ready frontend output
 - GFM Markdown article rendering and legacy image path normalization
 - Theme preview and activation
+- Distribution Management, GEOFlow Agent target-site packages, and WordPress REST channels
+- Static homepages, article pages, sitemap, `llms.txt`, and TXT map generation
+- Analytics for system overview, single-site operations, multi-site distribution, access logs, and AI crawlers
 - admin i18n, GitHub version update reminders, and admin account management
 - Skill / CLI / API collaboration
 

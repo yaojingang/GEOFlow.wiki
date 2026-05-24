@@ -1,8 +1,8 @@
 # Model Setup Guide
 
-This page explains the safest way to connect AI models to GEOFlow.
+This page explains the safest way to connect AI models to GEOFlow and make chat, embedding, RAG, and knowledge chunking work together.
 
-## 1. Where model setup lives
+## 1. Where Model Setup Lives
 
 Admin path:
 
@@ -15,22 +15,33 @@ This area handles:
 - setting model type
 - configuring API URL and model ID
 - enabling or disabling models
+- testing model connections
 - setting failover priority
 - setting the default embedding model
+- configuring knowledge chunking strategy
 
-## 2. What you need to fill in
+## 2. Supported Provider Types
+
+GEOFlow supports two main integration styles:
+
+- OpenAI-compatible providers: DeepSeek, OpenAI proxies, Zhipu, Volcengine Ark, MiniMax, Alibaba DashScope, and similar providers.
+- Native Gemini endpoints: for Gemini chat / embedding models without pretending they are OpenAI-compatible routes.
+
+If the provider clearly offers an OpenAI-compatible endpoint, configure it that way. If you use Gemini, use the native Gemini configuration.
+
+## 3. What You Need to Fill In
 
 In most cases you need at least:
 
 - model name
-- API URL
+- provider / API URL
 - model ID
 - Bearer Token / API Key
-- model type
+- model type: `chat` or `embedding`
 
 The most common starting point is a `chat` model. If you want knowledge-base RAG, you also need an `embedding` model.
 
-## 3. API URL rules
+## 4. API URL Rules
 
 GEOFlow supports both:
 
@@ -53,36 +64,22 @@ Practical examples:
 - OpenAI-compatible proxy: `https://example.com/v1`
 - Zhipu: `https://open.bigmodel.cn/api/paas/v4`
 - Volcengine Ark: `https://ark.cn-beijing.volces.com/api/v3`
+- Gemini: follow the Gemini provider hint in the admin form for API key and model ID
 
-Avoid mixing a full chat endpoint with a provider whose actual version path is different unless you have verified it.
+Avoid mixing a full chat endpoint with a provider base URL unless you have verified the provider documentation.
 
-## 4. Model-selection advice
+## 5. Model-selection Advice
 
 At the beginning, it is better to:
 
 - connect one stable chat model first
-- prove title generation and body generation first
-- only then add more complex provider combinations
+- prove title generation and body generation
+- add an embedding model after the core flow works
+- only then add smart failover and complex provider combinations
 
-Do not start by optimizing for:
+Title generation usually benefits from fast models. Long-form writing, complex strategies, and semantic chunk planning can use models selected for cost and context length.
 
-- too many models at once
-- complicated provider combinations
-- aggressive fallback orchestration
-
-## 5. Reasoning-model considerations
-
-Some reasoning-capable models stay silent for longer before returning output.
-That means:
-
-- request timeouts should not be too aggressive
-- low-speed abort settings should not be too strict
-- title and body generation should share sane timeout defaults
-
-A model can be very strong but still be a poor fit for every task.
-For example, title generation often benefits more from fast models than from the heaviest reasoning models.
-
-## 6. Embedding-model considerations
+## 6. Embedding-model Considerations
 
 Embedding models are used for knowledge-base vectorization and RAG retrieval.
 
@@ -96,38 +93,45 @@ Check these points:
 
 If the knowledge preview shows chunks but zero vectors, the knowledge base has been split, but embeddings were not written.
 
-## 7. Smart model failover
+## 7. Knowledge Chunking Strategy
 
-GEOFlow currently supports two task modes:
+The AI Models page also configures knowledge chunking:
+
+- Structured rule chunking: recommended default, stable and low-cost.
+- Automatic strategy: GEOFlow chooses from configured behavior.
+- LLM semantic planning: a chat model plans boundaries, then GEOFlow rebuilds final chunks from source text.
+
+Semantic planning is useful for long or structurally complex documents. Use a fast, low-cost model with enough context. If planning fails, GEOFlow falls back to rule chunking.
+
+## 8. Smart Model Failover
+
+GEOFlow supports two task modes:
 
 - `fixed`
 - `smart_failover`
 
-Use `fixed` when you want predictable output and cost.
-Use `smart_failover` when uptime matters more than keeping every article on the same provider.
+Use `fixed` when you want predictable output and cost. Use `smart_failover` when uptime matters more than keeping every article on the same provider.
 
 Where:
 
 - `fixed` always uses the primary model
 - `smart_failover` tries the next available chat model by priority when the primary one fails
 
-Recommendation:
+Recommendation: stabilize the main model first, then enable failover, and make priorities explicit.
 
-- stabilize the main model first
-- then enable failover
-- make priorities explicit
-
-## 7. Minimum post-setup validation
+## 9. Minimum Post-setup Validation
 
 You should verify at least:
 
 1. the model can be saved
-2. title generation works
-3. body generation works
-4. tasks can use the model
-5. if failover is enabled, fallback actually works
+2. connection test succeeds
+3. title generation works
+4. body generation works
+5. the embedding model can write knowledge vectors
+6. semantic chunking falls back to rules when planning fails
+7. if failover is enabled, fallback actually works
 
-## 8. Common issues
+## 10. Common Issues
 
 ### 404 from the model endpoint
 
@@ -136,6 +140,7 @@ Common causes:
 - wrong base URL
 - provider does not actually use a `/v1`-style path
 - wrong model ID
+- Gemini configured through an OpenAI-compatible route by mistake
 
 ### Timeout
 
@@ -144,6 +149,7 @@ Common causes:
 - reasoning model is too slow for the request settings
 - timeout strategy is too short
 - provider-side network instability
+- semantic chunk planning document is too long
 
 ### Model saves successfully but tasks still fail
 
@@ -154,7 +160,7 @@ Common causes:
 - quota limits
 - provider response shape mismatch
 
-## 9. Guiding principle
+## 11. Guiding Principle
 
 In one sentence:
 

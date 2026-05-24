@@ -1,29 +1,38 @@
 # Roadmap
 
-GEOFlow’s next phase is centered on three layers of evolution.
+GEOFlow 2.0 already includes Analytics, Distribution Management, target-site packages, WordPress REST channels, Gemini support, and semantic knowledge chunking. The next stage is less about adding isolated modules and more about making the current workflow more stable, observable, and operationally useful.
 
-## Near term: 1-3 months
+## Capabilities Already in the Current Version
 
-- expand GEO-related companion Skills
-- improve CLI coverage
-- strengthen theme preview and activation workflows
-- continue refining multilingual admin and frontend support
-- keep improving public docs and wiki coverage
+- multi-model integration with OpenAI-compatible providers and native Gemini endpoints
+- rule chunking, optional LLM semantic planning, and stable fallback for knowledge bases
+- Analytics for system overview, single-site operations, multi-site distribution, self-service logs, and AI crawler recognition
+- Distribution Management with GEOFlow Agent, target-site packages, static mode, and remote settings sync
+- WordPress REST channels for publish, update, delete, media upload, categories, and tags
+- admin dashboard as an operations hub with companion Skill resources
 
-## Mid term: 3-6 months
+## Near Term: 1-3 Months
 
-- AI-search data collection and analysis
-- reference-page analysis, style understanding, and cloning support
-- stronger generation quality control
-- a more mature template system
-- clearer external automation and API workflows
+- improve Distribution Management stability, error messages, and batch retry behavior
+- strengthen WordPress channel handling for categories, tags, status, and featured images
+- improve Analytics log import, log parsing, and AI crawler recognition rules
+- expand GEO-related companion Skills, especially template, design, and CLI operations
+- keep improving Wiki, deployment docs, and localized README coverage
 
-## Long-term direction
+## Mid Term: 3-6 Months
 
-- multi-end synchronization
-- stronger knowledge governance and content governance
+- stronger content-quality evaluation and review assistance
+- AI-search data collection and trend analysis
+- reference-page analysis, style understanding, and theme cloning support
+- batch operations, health checks, and alerts for multi-site distribution
+- clearer external APIs, webhooks, and automation workflows
+
+## Long-term Direction
+
+- more mature knowledge governance and content governance
 - a more complete theme-package ecosystem
-- a more mature GEO content operating platform
+- multi-end synchronization and multi-organization collaboration
+- a GEO content operations platform for teams
 
 One point matters:
 
@@ -33,3 +42,6 @@ The roadmap is not about adding features for their own sake. GEOFlow only makes 
 - knowledge assets
 - maintainable workflows
 - stable system behavior
+- clear data feedback
+
+If those foundations are weak, automation and distribution only amplify the problem.

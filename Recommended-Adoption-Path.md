@@ -21,6 +21,7 @@ The goal here is not to chase the “strongest” model, but to build a stable c
 - models
 - prompts
 - knowledge integration
+- knowledge chunking strategy and default embedding model
 
 ## Stage 4: Build task and review workflows
 
@@ -30,15 +31,25 @@ Turn recurring content patterns into tasks and route them through scheduling and
 
 Only after the workflow is stable should you optimize templates, themes, and presentation.
 
-## Stage 6: Expand automation
+## Stage 6: Enable multi-site distribution when needed
+
+If you need multiple content outlets, configure:
+
+- GEOFlow Agent target-site packages
+- WordPress REST channels
+- publication scope: local, channels, or local plus channels
+- remote settings sync, queues, and logs
+
+Prove one target site first, then expand to more channels.
+
+## Stage 7: Expand automation
 
 Then add:
 
 - CLI
 - Skills
 - APIs
-- multi-site delivery
-- automated distribution
+- Webhooks or external automation orchestration
 
 The principle is simple:
 

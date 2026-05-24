@@ -34,14 +34,20 @@ GEOFlow 的长期方向不是只依赖后台页面操作。
 - 让 GEOFlow 与更复杂的工作流协同
 - 做面向任务的自动化操作，而不是单点脚本
 
-当前已经公开的配套 skill 包括：
+当前重点配套 skill 包括：
 
-- `geoflow-cli-ops`
-- `geoflow-template`
+- `yao-geoflow-template`
+- `yao-geoflow-design`
+- `yao-geoflow-cli`
 
 它们分别对应：
 
-- 面向 CLI 的系统运维与内容操作
 - 面向前台模板映射和复刻的预览优先流程
+- 面向后台 Blade、Tailwind 和 UI 规范的设计迭代
+- 面向本地 GEOFlow 系统的命令行巡检、运维和内容操作
+
+配套仓库：
+
+- [yaojingang/yao-geo-skills](https://github.com/yaojingang/yao-geo-skills)
 
 未来 Skill / CLI / API 的价值，在于让 GEOFlow 从“后台系统”逐步演进成“内容操作平台”。

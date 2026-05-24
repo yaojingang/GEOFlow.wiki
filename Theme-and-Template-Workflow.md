@@ -43,7 +43,7 @@ The system resolves views in this order:
 1. `theme.<theme-id>.<template>`
 2. built-in `site.<template>` fallback
 
-The `geoflow-template` Skill may still output design artifacts such as:
+The `yao-geoflow-template` Skill may still output design artifacts such as:
 
 ```text
 themes/<theme-id>/
@@ -75,10 +75,12 @@ Those artifacts are useful for review and iteration, but the production Laravel 
 The safest workflow is:
 
 1. define the reference site or target visual direction
-2. use `geoflow-template` to extract module mapping and tokens
+2. use `yao-geoflow-template` to extract module mapping and tokens
 3. build the theme package
 4. preview it dynamically first
 5. activate it in admin only after preview approval
+
+Use `yao-geoflow-design` when changing Blade / Tailwind structure within GEOFlow admin UI conventions, and `yao-geoflow-cli` for local inspection or batch operations.
 
 This matters because it:
 

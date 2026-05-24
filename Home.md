@@ -8,19 +8,16 @@ GEOFlow 是一套面向 GEO 内容工程、AI 搜索适配、多站点分发与�
 
 <table>
   <tr>
+    <td width="34%" rowspan="3"><img src="https://raw.githubusercontent.com/yaojingang/GEOFlow/main/docs/images/screenshots/analytics.png" alt="GEOFlow 中文数据分析" /><br /><sub>数据分析</sub></td>
+    <td width="33%" rowspan="2"><img src="https://raw.githubusercontent.com/yaojingang/GEOFlow/main/docs/images/screenshots/site-settings.png" alt="GEOFlow 中文网站设置" /><br /><sub>网站设置</sub></td>
     <td width="33%"><img src="https://raw.githubusercontent.com/yaojingang/GEOFlow/main/docs/images/screenshots/home.png" alt="GEOFlow 中文后台首页" /><br /><sub>后台首页</sub></td>
-    <td width="33%"><img src="https://raw.githubusercontent.com/yaojingang/GEOFlow/main/docs/images/screenshots/analytics.png" alt="GEOFlow 中文数据分析" /><br /><sub>数据分析</sub></td>
+  </tr>
+  <tr>
     <td width="33%"><img src="https://raw.githubusercontent.com/yaojingang/GEOFlow/main/docs/images/screenshots/task-management.png" alt="GEOFlow 中文任务管理" /><br /><sub>任务管理</sub></td>
   </tr>
   <tr>
-    <td width="33%"><img src="https://raw.githubusercontent.com/yaojingang/GEOFlow/main/docs/images/screenshots/distribution-channel.png" alt="GEOFlow 中文分发渠道详情" /><br /><sub>分发渠道</sub></td>
-    <td width="33%"><img src="https://raw.githubusercontent.com/yaojingang/GEOFlow/main/docs/images/screenshots/materials.png" alt="GEOFlow 中文素材管理" /><br /><sub>素材管理</sub></td>
     <td width="33%"><img src="https://raw.githubusercontent.com/yaojingang/GEOFlow/main/docs/images/screenshots/ai-config.png" alt="GEOFlow 中文 AI 模型配置" /><br /><sub>AI 模型配置</sub></td>
-  </tr>
-  <tr>
-    <td width="33%"><img src="https://raw.githubusercontent.com/yaojingang/GEOFlow/main/docs/images/screenshots/site-settings.png" alt="GEOFlow 中文网站设置" /><br /><sub>网站设置</sub></td>
-    <td width="33%"></td>
-    <td width="33%"></td>
+    <td width="33%"><img src="https://raw.githubusercontent.com/yaojingang/GEOFlow/main/docs/images/screenshots/materials.png" alt="GEOFlow 中文素材管理" /><br /><sub>素材管理</sub></td>
   </tr>
 </table>
 

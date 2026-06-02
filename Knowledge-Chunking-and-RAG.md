@@ -2,6 +2,8 @@
 
 Knowledge bases are the core input layer in GEOFlow. High-quality knowledge makes generation more stable and more grounded in real business material. Low-quality knowledge turns automation into a noise amplifier.
 
+For a complete explanation of knowledge base principles, usage, vectorization rules, retrieval algorithms, and governance logic, start with: [AI Knowledge Base Tutorial](AI-Knowledge-Base-Tutorial).
+
 ## 1. Minimum Setup
 
 If you only want to upload files and preview chunks, an embedding model is not required.

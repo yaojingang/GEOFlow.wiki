@@ -19,6 +19,8 @@ GEOFlow now covers a complete operating loop from knowledge assets to AI generat
 - stable fallback when semantic planning fails
 - chunk metadata for title, section path, strategy, sequence, and source hash
 - task-level knowledge retrieval during article generation
+- Enterprise Knowledge projects for organizing multiple uploaded or pasted sources into structured drafts
+- queued AI cleanup, source-coverage backfill, revision history, and manual-review notes
 
 ## 3. Materials and Prompts
 
@@ -54,17 +56,20 @@ GEOFlow now covers a complete operating loop from knowledge assets to AI generat
 - SEO metadata, Open Graph, and structured data
 - GFM Markdown rendering for headings, lists, tables, code blocks, quotes, and images
 - uploaded image path normalization
-- theme preview, theme packages, and activation
+- theme preview, theme packages, activation, and live theme editing
+- configurable homepage modules, custom CSS, and the APIHot recommendation theme
 
 ## 7. Multi-site Distribution
 
 - GEOFlow Agent target-site packages
 - WordPress REST API channels
+- Generic HTTP API channels
 - encrypted Application Passwords and Agent secrets
-- connection tests, remote settings sync, queue, and logs
+- connection tests, selected-channel settings sync, queue, and logs
 - static mode and rewrite mode
 - remote homepage, article pages, sitemap, `llms.txt`, and TXT map generation
 - remote article editing, deletion, and local back-write where applicable
+- distribution strategies and clearer article-level distribution status
 
 ## 8. Analytics
 
@@ -86,4 +91,4 @@ GEOFlow now covers a complete operating loop from knowledge assets to AI generat
 
 The real value is not that these modules exist separately, but that they form one system path:
 
-> knowledge base -> materials -> tasks -> queue -> generation -> review -> publishing -> distribution -> analytics -> ongoing maintenance
+> knowledge base / Enterprise Knowledge -> materials -> tasks -> queue -> generation -> review -> publishing -> distribution -> analytics -> ongoing maintenance

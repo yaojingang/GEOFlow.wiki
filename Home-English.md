@@ -2,7 +2,9 @@
 
 Welcome to the GEOFlow Wiki.
 
-GEOFlow is an open-source system for GEO content engineering, AI-search-ready publishing, multi-site distribution, and automated content operations. It is not just a CMS and not just an AI writing tool. It is closer to a content operating system that connects models, knowledge bases, materials, tasks, review, publishing, analytics, GEOFlow Agent / WordPress REST distribution, and Skill / CLI / API collaboration into one workflow.
+GEOFlow is an open-source system for GEO content engineering, AI-search-ready publishing, multi-site distribution, and automated content operations. It is not just a CMS and not just an AI writing tool. It is closer to a content operating system that connects models, Enterprise Knowledge, materials, tasks, review, publishing, analytics, GEOFlow Agent / WordPress REST / Generic HTTP API distribution, and Skill / CLI / API collaboration into one workflow.
+
+Current public version: **v2.1.0**, released on 2026-06-26. See the [Changelog](Changelog).
 
 ## UI Preview
 
@@ -43,16 +45,17 @@ Recommended reading order:
 9. [Knowledge Chunking and RAG](Knowledge-Chunking-and-RAG)
 10. [Distribution Management and Target Sites](Distribution-Management-and-Target-Sites)
 11. [Analytics and Logs](Analytics-and-Logs)
-12. [Recommended Adoption Path](Recommended-Adoption-Path)
-13. [Skill / CLI / API Ecosystem](Skill-CLI-API-Ecosystem)
-14. [Roadmap](Roadmap)
-15. [Author and Project](Author-and-Project)
-16. [Getting Started](Getting-Started)
-17. [FAQ](FAQ)
-18. [Deployment Guide](Deployment-Guide)
-19. [Deployment Scripts Guide](Deployment-Scripts-Guide)
-20. [Deployment Checklist](Deployment-Checklist)
-21. [Theme and Template Workflow](Theme-and-Template-Workflow)
+12. [Theme and Template Workflow](Theme-and-Template-Workflow)
+13. [Changelog](Changelog)
+14. [Recommended Adoption Path](Recommended-Adoption-Path)
+15. [Skill / CLI / API Ecosystem](Skill-CLI-API-Ecosystem)
+16. [Roadmap](Roadmap)
+17. [Author and Project](Author-and-Project)
+18. [Getting Started](Getting-Started)
+19. [FAQ](FAQ)
+20. [Deployment Guide](Deployment-Guide)
+21. [Deployment Scripts Guide](Deployment-Scripts-Guide)
+22. [Deployment Checklist](Deployment-Checklist)
 
 If there is one line that best describes GEOFlow:
 
@@ -63,13 +66,13 @@ Its current strengths include:
 - Multi-model integration with OpenAI-compatible providers and native Gemini endpoints
 - chat / embedding model types, provider URL adaptation, and connection tests
 - Centralized material libraries
-- author libraries, semantic knowledge chunk planning, and vectorization status preview
+- author libraries, semantic knowledge chunk planning, Enterprise Knowledge draft generation, and vectorization status preview
 - Task scheduling, queueing, and worker execution
 - Draft, review, and publish workflows, including local / channel / local-plus-channel publication scope
 - Search- and AI-citation-ready frontend output
 - GFM Markdown article rendering and legacy image path normalization
-- Theme preview and activation
-- Distribution Management, GEOFlow Agent target-site packages, and WordPress REST channels
+- Theme preview, activation, live editing, and theme packages
+- Distribution Management, GEOFlow Agent target-site packages, WordPress REST channels, and Generic HTTP API channels
 - Static homepages, article pages, sitemap, `llms.txt`, and TXT map generation
 - Analytics for system overview, single-site operations, multi-site distribution, access logs, and AI crawlers
 - admin i18n, GitHub version update reminders, and admin account management

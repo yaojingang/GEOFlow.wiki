@@ -4,7 +4,7 @@ Welcome to the GEOFlow Wiki.
 
 GEOFlow is an open-source system for GEO content engineering, AI-search-ready publishing, multi-site distribution, and automated content operations. It is not just a CMS and not just an AI writing tool. It is closer to a content operating system that connects models, Enterprise Knowledge, materials, tasks, review, publishing, analytics, GEOFlow Agent / WordPress REST / Generic HTTP API distribution, and Skill / CLI / API collaboration into one workflow.
 
-Current public version: **v2.1.0**, released on 2026-06-26. See the [Changelog](Changelog).
+Current public version: **v2.3.0**, released on 2026-08-09. See the [Changelog](Changelog).
 
 ## UI Preview
 

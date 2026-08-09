@@ -2,6 +2,17 @@
 
 This page is not the full deployment manual. It is the practical checklist to run before and after going live.
 
+## 0. Version and upgrade source
+
+Before deploying or upgrading, confirm:
+
+- the target version matches the repository `version.json`, GitHub Release, and Wiki changelog
+- the release notes and upgrade guidance have been reviewed
+- the database, uploads, and environment configuration are backed up, and the current commit is recorded
+- the installation type is clear: fresh v2.3.0 installations may import the reference package, while existing sites retain their active theme, settings, authors, categories, and articles
+- `php artisan migrate --force` and `php artisan geoflow:security-audit` will run after the code update, followed by a queue worker restart
+- upgrades from earlier security releases include managed-image readiness and deletion-gate checks
+
 ## 1. Base environment
 
 Confirm these conditions first:

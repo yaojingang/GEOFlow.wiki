@@ -1,56 +1,51 @@
 # Changelog
 
-Current public version: **v2.1.0**
+Current public version: **v2.3.0**
 
-Release date: 2026-06-26
+Release date: 2026-08-09
 
 The full code-level changelog is maintained in the main repository:
 
 - [English CHANGELOG](https://github.com/yaojingang/GEOFlow/blob/main/docs/CHANGELOG_en.md)
 - [Chinese CHANGELOG](https://github.com/yaojingang/GEOFlow/blob/main/docs/CHANGELOG.md)
 - [version.json](https://github.com/yaojingang/GEOFlow/blob/main/version.json)
+- [v2.3.0 GitHub Release](https://github.com/yaojingang/GEOFlow/releases/tag/v2.3.0)
 
-## v2.1.0
+## v2.3.0
 
-### Enterprise Knowledge Drafting
+### Website theme and reference content
 
-- The admin now includes an Enterprise Knowledge entry for creating projects, uploading or pasting multiple sources, reviewing parsed sources, generating AI drafts, and keeping revision history.
-- Draft generation runs through the queue, so long source material does not block the admin page.
-- Source parsing covers common formats including text, Markdown, HTML, CSV, JSON, XML, PDF, Word, and Excel.
-- AI cleanup and structured organization now prioritize source coverage. Long inputs are processed by module, and missing source facts are backfilled into the relevant sections to reduce over-simplification.
-- Drafts keep modules, audience, content format, manual-review notes, and source summaries for later review and publishing.
+- Added the Enterprise Signature default website theme with home, category, article, About, archive, and pagination pages, plus dedicated styles, scripts, design tokens, and module mappings.
+- Added the versioned `frontend-reference-v1` package with 50 Markdown articles grouped into feature guides and deployment operations.
+- Fresh databases receive theme 21 and the reference package through `geoflow:install`; `--without-demo` keeps the minimal installation path available.
+- Existing sites retain their active theme, settings, authors, categories, and articles during upgrades, without importing duplicate reference content.
 
-### Knowledge Bases and Materials
+### Admin workflows
 
-- Knowledge-base detail pages now include a Markdown editor for viewing and adjusting knowledge content directly.
-- Knowledge-base detail pages can resubmit semantic chunking and safely return to the detail page afterward.
-- The materials page now links into the Enterprise Knowledge builder, making it easier to turn source material into reusable knowledge.
+- Added a manual publication workspace for article posts and public-target comments, including identity, account, assignee, schedule, risk, status history, and result tracking.
+- The article picker provides server-side search and pagination while retaining the historical article linked to the current task. Exact-content, target-URL, and source-article duplicate checks cover the complete 90-day window.
+- State transitions reauthorize the current assignee inside the database lock, preventing operations by a former assignee after concurrent reassignment.
+- Regular administrators can process only their assigned work, and the system does not store external passwords, cookies, tokens, or OAuth credentials.
+- Added a standalone Admin UI V2 prototype covering 84 page states across eight product groups, with a component gallery, build scripts, and automated checks.
 
-### Themes, Frontend, and SEO
+### AI runtime and security
 
-- Added live theme-template editing from the admin.
-- Site settings now support homepage module configuration and custom styling, and target-site packages can sync richer homepage structures.
-- Added the APIHot recommendation frontend theme with home, category, archive, article pages, and bundled assets.
-- Frontend themes now share unified SEO metadata output, reducing inconsistent titles, Open Graph data, and structured data across themes.
+- Official OpenAI chat models now use the Responses API, while third-party OpenAI-compatible services keep their compatible drivers; Gemini model parameters and an Atlas Cloud preset were also added.
+- Model connection tests now count toward quota and usage audits, and upstream errors are sanitized before display.
+- Automated coverage now includes themes, manual publication, AI runtime behavior, authorization, outbound requests, and fresh-install protection.
 
-### Distribution and Target Sites
+### Upgrade notes
 
-- Tasks now include distribution strategies for local, channel-only, and local-plus-channel publishing.
-- Article lists show clearer distribution status, remote-copy links, sync state, and failure information.
-- Distribution Management can sync target-site settings for selected active GEOFlow Agent channels.
-- Target-site packages now follow the same SEO metadata contract as local frontend pages.
+- Back up the database, uploads, and environment configuration, and record the current commit before upgrading.
+- After updating the code, run `php artisan migrate --force` and `php artisan geoflow:security-audit`, then restart queue workers.
+- Upgrades from earlier security releases should also complete managed-image readiness and deletion-gate checks.
 
-### Deployment Stability
+## v2.2.0
 
-- Added install-state tracking and default-data seed guards so existing deployments are not polluted by repeated demo data after restarts, migrations, or upgrades.
-- Default-admin initialization now supports email configuration.
-- Added production entrypoint, Redis session, Docker image, network, permissions, and reverse-proxy improvements.
-- Admin paths and Reverb auth paths now support subdirectory deployments, reducing asset and WebSocket issues when `APP_URL` includes a path prefix.
+- Added anonymous successful-login telemetry with separate Web and API channels.
+- The fixed payload allowlist excludes usernames, emails, IP addresses, domains, page paths, content, and secrets.
+- Collection runs after the response, cannot change the login result, and can be disabled completely.
 
-### Verification
+## Previous versions
 
-- Full release verification passed with `479 passed` and `3179 assertions`.
-
-## Previous Versions
-
-Previous versions include v2.0.4, v2.0.3, v2.0.2, v2.0.1, v2.0, and v1.2.x. See the main repository [English CHANGELOG](https://github.com/yaojingang/GEOFlow/blob/main/docs/CHANGELOG_en.md) for the complete history.
+Previous versions include v2.1.2, v2.1.1, v2.1.0, v2.0.x, and v1.2.x. See the main repository [English CHANGELOG](https://github.com/yaojingang/GEOFlow/blob/main/docs/CHANGELOG_en.md) for complete history.

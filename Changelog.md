@@ -1,15 +1,19 @@
 # Changelog
 
-Current public version: **v2.3.0**
+Current stable release: **v3.0.0**
 
-Release date: 2026-08-09
+Release date: 2026-09-05
 
 The full code-level changelog is maintained in the main repository:
 
 - [English CHANGELOG](https://github.com/yaojingang/GEOFlow/blob/main/docs/CHANGELOG_en.md)
 - [Chinese CHANGELOG](https://github.com/yaojingang/GEOFlow/blob/main/docs/CHANGELOG.md)
-- [version.json](https://github.com/yaojingang/GEOFlow/blob/main/version.json)
-- [v2.3.0 GitHub Release](https://github.com/yaojingang/GEOFlow/releases/tag/v2.3.0)
+- [Stable version.json](https://github.com/yaojingang/GEOFlow/releases/download/v3.0.0/version.json)
+- [v3.0.0 GitHub Release](https://github.com/yaojingang/GEOFlow/releases/tag/v3.0.0)
+
+## v3.0.0
+
+The [3.0 upgrade tutorial (Chinese)](v3.0.0-升级教程) covers both deployment paths and their acceptance checks. See the [v3.0.0 English changelog](https://github.com/yaojingang/GEOFlow/blob/v3.0.0/docs/CHANGELOG_en.md) for the full feature and compatibility changes.
 
 ## v2.3.0
 

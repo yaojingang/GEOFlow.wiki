@@ -1,8 +1,10 @@
 # Deployment Guide
 
+> **GEOFlow 3.0**: Use the [3.0 upgrade tutorial (Chinese)](v3.0.0-升级教程) for existing installations and the [current production deployment guide](https://github.com/yaojingang/GEOFlow/blob/main/docs/deployment/DEPLOYMENT.md) for fresh installations. The historical reference below contains older PHP, initialization, worker, and update instructions; follow the current guides for 3.0.
+
 This guide explains how to deploy GEOFlow from scratch, including server requirements, network requirements, Docker deployment, non-Docker PHP-FPM deployment, reverse proxy setup, subdirectory deployment, first login, and password changes.
 
-For a short pre-launch checklist, see [Deployment Checklist](Deployment-Checklist). If this is your first installation, start here.
+For the historical pre-launch checklist, see [Deployment Checklist](Deployment-Checklist).
 
 ## 1. What You Are Deploying
 

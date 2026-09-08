@@ -1,6 +1,6 @@
 # Deployment Scripts Guide
 
-> **Blue/green deployment and automatic migrations:** Use the [new tutorial](Blue-Green-Deployment-and-Automatic-Migrations) ([Chinese](蓝绿部署与自动迁移教程)) for signed managed installation, enrollment, and planned updates. Check its release prerequisites first. The existing deployment reference is preserved below.
+> **Blue/green deployment and automatic migrations:** Use the [blue/green deployment tutorial](Blue-Green-Deployment-and-Automatic-Migrations) ([Chinese](蓝绿部署与自动迁移教程)) for signed managed installation, enrollment, and planned updates. Check its release prerequisites first. The existing deployment reference is preserved below.
 
 This page explains how to use the reference deployment scripts in the GEOFlow `deploy-scripts/` directory, what server environments they fit, what to prepare before execution, how to verify the deployment, and how to troubleshoot common failures.
 

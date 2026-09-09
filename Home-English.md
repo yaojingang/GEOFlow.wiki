@@ -8,6 +8,8 @@ Current stable release: [GEOFlow v3.0.0](https://github.com/yaojingang/GEOFlow/r
 
 [Repository documentation center (Chinese)](https://github.com/yaojingang/GEOFlow/blob/main/docs/README.md) · [Changelog](Changelog)
 
+For a planned move to 3.1, read the [3.1 upgrade guide](v3.1.0-Upgrade-Guide). It pairs with Updater 0.4.0; confirm that both official releases and the signed update source are public before proceeding.
+
 [Blue/green deployment and automatic migrations](Blue-Green-Deployment-and-Automatic-Migrations) · [Chinese tutorial](蓝绿部署与自动迁移教程): signed installation, enrollment, planned updates, backups, and recovery. Check the tutorial’s release prerequisites before running the workflow.
 
 ## UI Preview

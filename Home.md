@@ -8,6 +8,8 @@ GEOFlow 是一套面向 GEO 内容工程、AI 搜索适配、多站点分发与�
 
 [仓库文档中心](https://github.com/yaojingang/GEOFlow/blob/main/docs/README.md) · [更新日志](更新日志)
 
+计划升级到 3.1 时，请阅读 [3.1 升级教程](v3.1.0-升级教程)。该流程配套 Updater 0.4.0，执行前需确认两个正式 Release 和签名更新源均已公开。
+
 [蓝绿部署与自动迁移教程](蓝绿部署与自动迁移教程) · [English tutorial](Blue-Green-Deployment-and-Automatic-Migrations)：首次签名安装、旧站接管、计划升级、备份和恢复。执行前请核对教程中的发布版本前提。
 
 ## 界面预览

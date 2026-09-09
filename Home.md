@@ -4,11 +4,11 @@
 
 GEOFlow 是一套面向 GEO 内容工程、AI 搜索适配、多站点分发与自动化内容运营的开源系统。它不是简单的 CMS，也不是单纯的 AI 写作工具。它更像一套内容操作系统：把模型、企业知识库、素材、任务、审核、发布、数据分析、GEOFlow Agent / WordPress REST / 通用 HTTP API 分发，以及 Skill / CLI / API 协同能力串成一条完整链路。
 
-当前正式版：[GEOFlow v3.0.0](https://github.com/yaojingang/GEOFlow/releases/tag/v3.0.0)，发布于 2026-09-05。已有实例请先阅读 [3.0 升级教程](v3.0.0-升级教程)，包含备份、停机升级、Updater 接管、数据回填、验收和恢复步骤。
+当前正式版：[GEOFlow v3.1.0](https://github.com/yaojingang/GEOFlow/releases/tag/v3.1.0)，配套 [Updater v0.4.0](https://github.com/yaojingang/geoflow-updater/releases/tag/v0.4.0)，发布于 2026 年 9 月 9 日。已有实例请先阅读 [3.1 升级教程](v3.1.0-升级教程)。
 
 [仓库文档中心](https://github.com/yaojingang/GEOFlow/blob/main/docs/README.md) · [更新日志](更新日志)
 
-计划升级到 3.1 时，请阅读 [3.1 升级教程](v3.1.0-升级教程)。该流程配套 Updater 0.4.0，执行前需确认两个正式 Release 和签名更新源均已公开。
+配套双架构镜像和签名更新源已公开，11 项正式候选验收全部通过。本次 3.0.0 到 3.1.0 升级及首次蓝绿布局转换需要维护窗口；已受管旧站先升级 Updater，再通过宿主机 CLI 确认维护计划。
 
 [蓝绿部署与自动迁移教程](蓝绿部署与自动迁移教程) · [English tutorial](Blue-Green-Deployment-and-Automatic-Migrations)：首次签名安装、旧站接管、计划升级、备份和恢复。执行前请核对教程中的发布版本前提。
 

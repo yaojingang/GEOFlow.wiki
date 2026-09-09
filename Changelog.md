@@ -1,15 +1,21 @@
 # Changelog
 
-Current stable release: **v3.0.0**
+Current stable release: **v3.1.0**
 
-Release date: 2026-09-05
+Release date: 2026-09-09
 
 The full code-level changelog is maintained in the main repository:
 
 - [English CHANGELOG](https://github.com/yaojingang/GEOFlow/blob/main/docs/CHANGELOG_en.md)
 - [Chinese CHANGELOG](https://github.com/yaojingang/GEOFlow/blob/main/docs/CHANGELOG.md)
-- [Stable version.json](https://github.com/yaojingang/GEOFlow/releases/download/v3.0.0/version.json)
-- [v3.0.0 GitHub Release](https://github.com/yaojingang/GEOFlow/releases/tag/v3.0.0)
+- [Stable version.json](https://github.com/yaojingang/GEOFlow/releases/download/v3.1.0/version.json)
+- [v3.1.0 GitHub Release](https://github.com/yaojingang/GEOFlow/releases/tag/v3.1.0)
+
+## v3.1.0
+
+Paired with [Updater v0.4.0](https://github.com/yaojingang/geoflow-updater/releases/tag/v0.4.0), this release adds signed plans, blue/green deployment, automatic migrations and full recovery, plus conversational task drafts, theme packages and AI visibility analysis. All 11 official dual-architecture candidate acceptance jobs passed.
+
+Follow the [3.1 upgrade guide](v3.1.0-Upgrade-Guide) to schedule maintenance. See the [v3.1.0 English changelog](https://github.com/yaojingang/GEOFlow/blob/v3.1.0/docs/CHANGELOG_en.md) for the complete changes.
 
 ## v3.0.0
 

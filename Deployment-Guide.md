@@ -2,7 +2,7 @@
 
 > **Blue/green deployment and automatic migrations:** Use the [blue/green deployment tutorial](Blue-Green-Deployment-and-Automatic-Migrations) ([Chinese](蓝绿部署与自动迁移教程)) for signed managed installation, enrollment, and planned updates. Check its release prerequisites first. The existing deployment reference is preserved below.
 
-> **GEOFlow 3.0**: Use the [3.0 upgrade tutorial (Chinese)](v3.0.0-升级教程) for existing installations and the [current production deployment guide](https://github.com/yaojingang/GEOFlow/blob/main/docs/deployment/DEPLOYMENT.md) for fresh installations. The historical reference below contains older PHP, initialization, worker, and update instructions; follow the current guides for 3.0.
+> **GEOFlow 3.1:** Use the [3.1 upgrade guide](v3.1.0-Upgrade-Guide) for existing installations and the [3.0 tutorial (Chinese)](v3.0.0-升级教程) for historical 2.x to 3.0 steps. For a fresh managed installation, start with [installing Updater](Blue-Green-Deployment-and-Automatic-Migrations#3-install-or-upgrade-updater). The reference below contains historical PHP, initialization, worker and update instructions; follow the current tutorials for deployment.
 
 This guide explains how to deploy GEOFlow from scratch, including server requirements, network requirements, Docker deployment, non-Docker PHP-FPM deployment, reverse proxy setup, subdirectory deployment, first login, and password changes.
 

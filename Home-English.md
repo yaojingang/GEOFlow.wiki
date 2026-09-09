@@ -4,11 +4,11 @@ Welcome to the GEOFlow Wiki.
 
 GEOFlow is an open-source system for GEO content engineering, AI-search-ready publishing, multi-site distribution, and automated content operations. It is not just a CMS and not just an AI writing tool. It is closer to a content operating system that connects models, Enterprise Knowledge, materials, tasks, review, publishing, analytics, GEOFlow Agent / WordPress REST / Generic HTTP API distribution, and Skill / CLI / API collaboration into one workflow.
 
-Current stable release: [GEOFlow v3.0.0](https://github.com/yaojingang/GEOFlow/releases/tag/v3.0.0), dated 2026-09-05. For existing installations, read the [3.0 upgrade tutorial (Chinese)](v3.0.0-升级教程), covering backups, maintenance, Updater enrollment, data backfills, acceptance checks, and recovery.
+Current stable release: [GEOFlow v3.1.0](https://github.com/yaojingang/GEOFlow/releases/tag/v3.1.0), paired with [Updater v0.4.0](https://github.com/yaojingang/geoflow-updater/releases/tag/v0.4.0), published on September 9, 2026. Existing installations should follow the [3.1 upgrade guide](v3.1.0-Upgrade-Guide).
 
 [Repository documentation center (Chinese)](https://github.com/yaojingang/GEOFlow/blob/main/docs/README.md) · [Changelog](Changelog)
 
-For a planned move to 3.1, read the [3.1 upgrade guide](v3.1.0-Upgrade-Guide). It pairs with Updater 0.4.0; confirm that both official releases and the signed update source are public before proceeding.
+Matching dual-architecture images and the signed update source are public, and all 11 official candidate acceptance jobs passed. The 3.0.0 to 3.1.0 upgrade and initial blue/green conversion require a maintenance window. Enrolled older sites first upgrade Updater, then confirm the maintenance plan through the host CLI.
 
 [Blue/green deployment and automatic migrations](Blue-Green-Deployment-and-Automatic-Migrations) · [Chinese tutorial](蓝绿部署与自动迁移教程): signed installation, enrollment, planned updates, backups, and recovery. Check the tutorial’s release prerequisites before running the workflow.
 
